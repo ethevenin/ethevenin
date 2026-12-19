@@ -3,8 +3,6 @@
 
 
 
-I'm a Network Systems Engineering Technology student at Polk State College, with a strong interest in IT systems, cybersecurity, and network infrastructure.
+  Aspiring cloud security and IAM professional studying Network Systems Engineering Technology at Polk State College. I'm passionate about cybersecurity and sharpen my skills through hands-on labs, virtual machine environments, and security projects that mirror real-world scenarios. 
 
-I'm building hands on experience through cybersecurity labs and projects involving virtual machines, Linux environments, networking, and security tools.
-
-I'm working toward a career in cybersecurity, with an interest in security operations (SOC), systems administration, and network security. My current focus is strengthening my foundation in IT fundamentals, networking, Linux, and security while continuing to build practical projects and expand my technical skills.
+  My goal is to help organizations protect their systems, manage access securely, and safeguard their digital environments. I'm eager to take on internships and entry-level roles where I can contribute to a team, learn from experienced professionals, and keep growing in IT and cybersecurity.
