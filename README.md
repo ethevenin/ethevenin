@@ -46,6 +46,7 @@
 - Security monitoring and threat detection
 - Cloud Security
 - Identity and Access Management (IAM)
+- Networking
 
 ---
 
